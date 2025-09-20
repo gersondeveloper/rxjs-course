@@ -1,4 +1,4 @@
-import { Component, OnInit, ViewEncapsulation } from '@angular/core';
+import {Component, inject, OnInit} from '@angular/core';
 
 @Component({
     selector: 'about',
@@ -6,11 +6,9 @@ import { Component, OnInit, ViewEncapsulation } from '@angular/core';
     styleUrls: ['./about.component.css'],
     standalone: false
 })
-export class AboutComponent implements OnInit {
+export class AboutComponent {
 
-  constructor() { }
 
-  ngOnInit() {
-  }
+
 
 }
